@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Venda de Ingressos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🎟️ Venda de Ingressos</h1>
+      <form id="formVenda">
+        <label>Sessão
+          <select id="sessao" required></select>
+        </label>
+
+        <div class="row">
+          <label>Nome do Cliente <input id="cliente" required /></label>
+          <label>CPF <input id="cpf" required /></label>
+        </div>
+
+        <div class="row">
+          <label>Assento (ex: A10) <input id="assento" required /></label>
+          <label>Tipo de Pagamento
+            <select id="pagamento" required>
+              <option value="">Selecione...</option>
+              <option>Cartão</option><option>Pix</option><option>Dinheiro</option>
+            </select>
+          </label>
+        </div>
+
+        <button type="submit" class="success">Confirmar Venda</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Ingressos Vendidos (Sessão Selecionada)</h2>
+      <table>
+        <thead><tr><th>Cliente</th><th>CPF</th><th>Assento</th><th>Pago</th></tr></thead>
+        <tbody id="tabela-ingressos"></tbody>
+      </table>
+      <div class="helper" id="lotacao-info"></div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/venda.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>

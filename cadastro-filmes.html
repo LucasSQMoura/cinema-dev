@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Filmes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🎬 Cadastro de Filmes</h1>
+      <form id="formFilme" enctype="multipart/form-data">
+        <label>Título <input id="titulo" required /></label>
+        <label>Descrição <textarea id="descricao" rows="3"></textarea></label>
+
+        <div class="row">
+          <label>Gênero
+            <select id="genero" required>
+              <option value="">Selecione...</option>
+              <option>Ação</option><option>Drama</option><option>Comédia</option>
+              <option>Ficção</option><option>Terror</option><option>Animação</option>
+            </select>
+          </label>
+          <label>Classificação Indicativa
+            <select id="classificacao" required>
+              <option value="">Selecione...</option>
+              <option>Livre</option><option>10</option><option>12</option>
+              <option>14</option><option>16</option><option>18</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="row">
+          <label>Duração (min) <input id="duracao" type="number" min="1" required /></label>
+          <label>Data de Estreia <input id="estreia" type="date" required /></label>
+        </div>
+
+        <label>Imagem do Filme <input id="imagem" type="file" accept="image/*" required /></label>
+
+        <button type="submit" class="success">Salvar Filme</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Filmes Cadastrados</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Imagem</th><th>Título</th><th>Gênero</th><th>Classificação</th><th>Duração</th><th>Estreia</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-filmes"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/filmes.js"></script>
+  <script src="js/footer.js"></script>
+
+</body>
+</html>

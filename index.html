@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>DevCine - Início</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/carousel.css">
+</head>
+<body>
+
+  <!-- ====== CABEÇALHO ====== -->
+  <header>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <img src="img/logo2.png" class="logo" alt="DevCine Logo">
+    </div>
+  </header>
+
+  <!-- ====== MENU PRINCIPAL ====== -->
+  <nav class="main-menu">
+    <a href="index.html">🏠 Início</a>
+    <a href="cadastro-filmes.html">🎬 Cadastrar Filmes</a>
+    <a href="cadastro-salas.html">🏟️ Cadastrar Salas</a>
+    <a href="cadastro-sessoes.html">🗓️ Cadastrar Sessões</a>
+    <a href="sessoes.html">📋 Sessões Disponíveis</a>
+    <a href="venda-ingressos.html">🎟️ Vender Ingressos</a>
+  </nav>
+
+  <!-- ====== CONTEÚDO PRINCIPAL ====== -->
+  <div class="container">
+    <div class="card">
+      <h2>🎞️ Bem-vindo ao DevCine!</h2>
+      <p>
+        O <strong>DevCine</strong> é o seu sistema de controle de cinema. Aqui você pode cadastrar filmes, sessões e salas,
+        além de gerenciar a venda de ingressos de forma prática e totalmente local (sem servidor).
+      </p>
+      <p>
+        Os filmes cadastrados abaixo representam o catálogo atual do cinema. Cada um com imagem, gênero e sessão disponível.
+        Escolha o seu favorito e garanta seu ingresso!
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🎥 Filmes em Cartaz</h2>
+      <div class="carousel-container">
+        <div class="carousel" id="carousel"></div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+        <div class="indicators" id="indicators"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== SCRIPTS ====== -->
+  <script src="js/storage.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/carousel.js"></script>
+</body>
+</html>

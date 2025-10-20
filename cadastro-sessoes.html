@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cadastro de Sessões</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🗓️ Cadastro de Sessões</h1>
+      <form id="formSessao">
+        <div class="row">
+          <label>Filme
+            <select id="filme" required></select>
+          </label>
+          <label>Sala
+            <select id="sala" required></select>
+          </label>
+        </div>
+
+        <div class="row">
+          <label>Data e Hora <input id="datahora" type="datetime-local" required /></label>
+          <label>Preço (R$) <input id="preco" type="number" step="0.01" min="0" required /></label>
+        </div>
+
+        <div class="row">
+          <label>Idioma
+            <select id="idioma" required>
+              <option value="">Selecione...</option>
+              <option>Dublado</option><option>Legendado</option>
+            </select>
+          </label>
+          <label>Formato
+            <select id="formato" required>
+              <option value="">Selecione...</option>
+              <option>2D</option><option>3D</option>
+            </select>
+          </label>
+        </div>
+
+        <button type="submit" class="success">Salvar Sessão</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Sessões Cadastradas</h2>
+      <table>
+        <thead>
+          <tr><th>Filme</th><th>Sala</th><th>Data/Hora</th><th>Preço</th><th>Idioma</th><th>Formato</th></tr>
+        </thead>
+        <tbody id="tabela-sessoes"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/sessoes.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>
